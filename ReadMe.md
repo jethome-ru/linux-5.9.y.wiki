@@ -1,1 +1,0 @@
-Repo to create patches for Armbian. patch/kernel/meson64-current/*
