@@ -1,1 +1,1 @@
-Welcome to the linux-5.9.y wiki!
+Repo to create patches for Armbian. patch/kernel/meson64-current/*
